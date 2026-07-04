@@ -1,0 +1,13 @@
+# Local environment and secrets
+.env
+
+# ACME account material and cert artifacts
+letsencrypt/
+certs/
+acme-challenge/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
